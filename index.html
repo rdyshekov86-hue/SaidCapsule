@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Политика конфиденциальности / Privacy Policy — SaidCapsule</title>
+    <style>
+        body { font-family: system-ui, -apple-system, sans-serif; line-height: 1.6; color: #222; max-width: 800px; margin: 0 auto; padding: 20px; background: #f4f6f8; }
+        .card { background: #fff; padding: 28px; border-radius: 12px; box-shadow: 0 2px 6px rgba(0,0,0,0.06); margin-bottom: 24px; }
+        h1 { font-size: 22px; margin-top: 0; color: #111; }
+        h2 { font-size: 17px; margin-top: 20px; color: #1a1a1a; border-bottom: 1px solid #eee; padding-bottom: 4px; }
+        p, li { font-size: 14.5px; }
+        .date { color: #666; font-size: 13px; margin-bottom: 16px; }
+        a { color: #0066cc; }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Политика конфиденциальности приложения «SaidCapsule»</h1>
+    <div class="date">Дата вступления в силу: 19 декабря 2026 г.</div>
+    <p>Настоящая Политика определяет порядок обработки и защиты информации в мобильном приложении <strong>«SaidCapsule»</strong> (далее — «Приложение»), предоставляемом самозанятым разработчиком <strong>Дышековым Русланом Мухамедовичем</strong>.</p>
+
+    <h2>1. Приватность дневника и локальное хранение</h2>
+    <ul>
+        <li><strong>Записи, статистика и настройки:</strong> Приложение работает по принципу local-first (локально на устройстве). Все ваши записи, темы, аналитика, PIN-код и настройки хранятся исключительно в памяти вашего смартфона в зашифрованной базе данных (SQLCipher с ключом в Android Keystore). Приложение не требует регистрации, не имеет собственного сервера и не синхронизирует данные в облако.</li>
+        <li><strong>Голосовой ввод:</strong> функция диктовки преобразует речь в текст средствами распознавания вашего устройства. Аудиозаписи голоса никогда не сохраняются и не отправляются разработчику.</li>
+        <li><strong>Экспорт и резервные копии:</strong> при создании отчётов (JSON, CSV, PDF или зашифрованный бэкап) файлы формируются локально на вашем устройстве и передаются только в выбранные вами приложения.</li>
+    </ul>
+
+    <h2>2. Реклама (Рекламная сеть Яндекса)</h2>
+    <p>Для бесплатного доступа в Приложение встроен SDK Рекламной сети Яндекса (ООО «ЯНДЕКС»). Рекламный модуль технически изолирован от базы данных дневника и никогда не имеет доступа к вашим записям, темам или имени партнёра. По умолчанию персонализированная реклама отключена (её можно включить вручную в Настройках). Для показа редких рекламных блоков (на экране Статистики и после экспорта) SDK использует только обезличенные технические параметры: рекламный идентификатор (Advertising ID), IP-адрес (на уровне региона), модель устройства и тип сети.</p>
+
+    <h2>3. Разрешения приложения</h2>
+    <ul>
+        <li><strong>Биометрия (Biometric / Fingerprint):</strong> исключительно для разблокировки дневника по отпечатку пальца по вашему желанию.</li>
+        <li><strong>Микрофон (Record Audio):</strong> исключительно для голосовой диктовки текста записи.</li>
+        <li><strong>Уведомления (Post Notifications):</strong> для отправки локальных напоминаний (уведомления содержат только заданный вами заголовок без текста записей).</li>
+        <li><strong>Интернет (Internet / Network State):</strong> используется исключительно рекламным модулем Яндекса для загрузки объявлений.</li>
+    </ul>
+
+    <h2>4. Ваши права и контакты</h2>
+    <p>Обработка технических данных рекламным модулем регулируется <a href="https://yandex.ru" target="_blank">Политикой конфиденциальности Яндекса</a>. Вы можете в любой момент полностью и безвозвратно удалить все данные дневника через меню «Настройки → Удалить все данные» (с подтверждением PIN-кодом) или удалив Приложение. По всем вопросам пишите Разработчику: <strong>dyshekovdavid@yandex.ru</strong>.</p>
+</div>
+
+<div class="card" lang="en">
+    <h1>Privacy Policy for «SaidCapsule»</h1>
+    <div class="date">Effective Date: December 19, 2026</div>
+    <p>This Privacy Policy explains how information is handled in the <strong>«SaidCapsule»</strong> mobile application (the «App»), provided by independent developer <strong>Ruslan Dyshekov</strong>.</p>
+
+    <h2>1. Diary Privacy & Local Storage</h2>
+    <ul>
+        <li><strong>Entries, Statistics & Settings:</strong> The App is strictly local-first. All diary entries, topics, insights, PIN hashes, and preferences are stored solely on your device inside an encrypted database (SQLCipher with keys protected by Android Keystore). There are no user accounts, no backend servers, and no cloud sync.</li>
+        <li><strong>Voice Dictation:</strong> Speech-to-text runs via your device's speech recognizer. No audio recordings are ever stored or sent to the Developer.</li>
+        <li><strong>Reports & Backups:</strong> Exported files (JSON, CSV, PDF, or encrypted backups) are generated locally and shared only when initiated by you.</li>
+    </ul>
+
+    <h2>2. Advertising (Yandex Mobile Ads)</h2>
+    <p>To keep the App free, we integrate the Yandex Mobile Ads SDK. The ad module is strictly isolated from your diary data and never accesses your entries, topics, or partner name. Personalized ads are off by default unless enabled in Settings. To display ads (on the Statistics tab and post-export), the SDK processes only anonymized technical identifiers: Advertising ID (AAID), IP address (region level), device model, and network state.</p>
+
+    <h2>3. App Permissions</h2>
+    <ul>
+        <li><strong>Biometrics:</strong> solely for optional fingerprint unlock.</li>
+        <li><strong>Microphone:</strong> solely for voice-to-text dictation into the capture field.</li>
+        <li><strong>Notifications:</strong> solely for local reminders (notifications show only your title, never diary text).</li>
+        <li><strong>Internet & Network State:</strong> used strictly by the ad SDK to load advertisements.</li>
+    </ul>
+
+    <h2>4. Your Rights & Contact</h2>
+    <p>Ad SDK data processing is governed by <a href="https://yandex.ru" target="_blank">Yandex Privacy Policy</a>. You can permanently wipe all diary data anytime via «Settings → Erase all data» (PIN-protected) or by uninstalling the App. Developer contact email: <strong>dyshekovdavid@yandex.ru</strong>.</p>
+</div>
+
+</body>
+</html>
