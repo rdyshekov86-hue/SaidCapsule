@@ -1,70 +1,134 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Политика конфиденциальности / Privacy Policy — SaidCapsule</title>
-    <style>
-        body { font-family: system-ui, -apple-system, sans-serif; line-height: 1.6; color: #222; max-width: 800px; margin: 0 auto; padding: 20px; background: #f4f6f8; }
-        .card { background: #fff; padding: 28px; border-radius: 12px; box-shadow: 0 2px 6px rgba(0,0,0,0.06); margin-bottom: 24px; }
-        h1 { font-size: 22px; margin-top: 0; color: #111; }
-        h2 { font-size: 17px; margin-top: 20px; color: #1a1a1a; border-bottom: 1px solid #eee; padding-bottom: 4px; }
-        p, li { font-size: 14.5px; }
-        .date { color: #666; font-size: 13px; margin-bottom: 16px; }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Политика конфиденциальности / Privacy Policy — SaidCapsule</title>
+<meta name="description" content="Политика конфиденциальности приложения SaidCapsule на русском и английском языках. Privacy Policy for SaidCapsule in Russian and English.">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #fbfaf8; --fg: #1b1b1b; --muted: #5c5c5c; --line: #dcd7cf; --card: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #14140f; --fg: #ecebe6; --muted: #a9a79f; --line: #35342c; --card: #1c1c16; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  nav {
+    display: flex; gap: .5rem; align-items: center; flex-wrap: wrap;
+    padding: 1rem 0 1.5rem; border-bottom: 1px solid var(--line); margin-bottom: 2rem;
+  }
+  nav a {
+    color: var(--fg); text-decoration: none; border: 1px solid var(--line);
+    border-radius: 999px; padding: .35rem .9rem; font-size: .9rem; background: var(--card);
+  }
+  nav a:hover { border-color: var(--fg); }
+  nav .spacer { flex: 1; }
+  h1 { font-size: 1.6rem; line-height: 1.25; margin: 2.5rem 0 .5rem; }
+  h1:first-of-type { margin-top: 0; }
+  h2 { font-size: 1.1rem; margin: 2rem 0 .5rem; }
+  p { margin: .6rem 0; }
+  p.meta { color: var(--muted); font-size: .92rem; }
+  ul { margin: .6rem 0 .6rem 1.1rem; padding: 0; }
+  li { margin: .35rem 0; }
+  a { color: inherit; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 3.5rem 0; }
+  footer { margin-top: 3rem; color: var(--muted); font-size: .85rem; }
+  .lang-note { color: var(--muted); font-size: .9rem; }
+  @media print { nav { display: none; } body { background: #fff; } }
+</style>
 </head>
 <body>
+<main>
+<nav>
+  <a href="#ru">Русский</a>
+  <a href="#en">English</a>
+  <span class="spacer"></span>
+  <span class="lang-note">SaidCapsule · app.saidcapsule</span>
+</nav>
 
-<div class="card">
-    <h1>Политика конфиденциальности приложения «SaidCapsule»</h1>
-    <div class="date">Дата вступления в силу: 20 декабря 2026 г.</div>
-    <p>Настоящая Политика определяет порядок обработки и защиты информации в мобильном приложении <strong>«SaidCapsule»</strong> (далее — «Приложение»), предоставляемом самозанятым разработчиком <strong>Дышековым Русланом Мухамедовичем</strong>.</p>
+<article id="ru" lang="ru">
+<h1>Политика конфиденциальности приложения «SaidCapsule»</h1>
+<p>Вступает в силу: 20 декабря 2026 г.</p>
+<p>Настоящая Политика определяет порядок обработки и защиты информации в мобильном приложении <strong>«SaidCapsule»</strong> (далее — «Приложение»), предоставляемом самозанятым разработчиком <strong>Дышековым Русланом Мухамедовичем</strong> (далее — «Разработчик»).</p>
+<p>Политика опубликована по адресу <a href="https://rdyshekov86-hue.github.io/SaidCapsule/">https://rdyshekov86-hue.github.io/SaidCapsule/</a> Тот же текст на английском языке — там же. Тот же текст встроен в Приложение и читается без доступа в сеть.</p>
+<h2>1. Полная автономность и локальное хранение</h2>
+<p>Приложение работает по принципу <strong>local-first</strong>: всё, что вы в нём делаете, остаётся на вашем устройстве.</p>
+<ul><li><strong>Рекламы, аналитики, трекеров, учётных записей, облачной синхронизации и сервера нет.</strong> У Приложения нет даже разрешения android.permission.INTERNET, поэтому оно физически не может открыть сетевое соединение. Данные некуда отправлять: у Разработчика нет ни сервера, ни базы, ни копии ваших записей.</li><li><strong>Записи дневника и настройки</strong> (текст, краткое содержание, окраска и интенсивность, категории и темы, необязательный срок, признак «личное», имя партнёра, темы, язык, тема оформления, параметры защиты) хранятся только на устройстве в базе <strong>SQLCipher (AES-256)</strong>; ключ создаётся на устройстве и оборачивается <strong>Android Keystore</strong>, поэтому за пределами телефона его не существует.</li><li><strong>PIN-код</strong> хранится только как медленный хеш с солью (<strong>PBKDF2</strong>), никогда — как цифры.</li><li><strong>Отчёты и резервные копии</strong> (JSON, CSV, PDF, зашифрованный бэкап) формируются локально и пишутся в папку Приложения Android/data/app.saidcapsule/files/Documents/SaidCapsule/, а передаются только в те приложения, которые вы выберете сами. Это обычные файлы: если вы сделали экспорт, ответственность за них ваша, а зашифрованный экспорт настолько надёжен, насколько надёжен его пароль.</li><li>Системное резервное копирование Android для Приложения отключено (android:allowBackup="false").</li></ul>
+<h2>2. Разрешения Приложения и его манифест</h2>
+<p>Приложение запрашивает у вас три разрешения, каждое — в момент первого использования, а не при запуске:</p>
+<ul><li><strong>Биометрия</strong> (USE_BIOMETRIC, а также устаревшее USE_FINGERPRINT для старых версий Android) — исключительно для разблокировки дневника по отпечатку пальца или лицу, по вашему желанию. Если вы откажетесь, останется PIN-код.</li><li><strong>Микрофон</strong> (RECORD_AUDIO) — исключительно для голосовой диктовки текста записи. Если вы откажетесь, кнопка диктовки исчезнет и объяснит почему.</li><li><strong>Уведомления</strong> (POST_NOTIFICATIONS, Android 13 и новее) — исключительно для напоминаний, которые вы создаёте сами. Если вы откажетесь, напоминание сохранится, но телефон его не покажет, и Приложение скажет об этом прямо.</li></ul>
+<p>Дополнительно в итоговом (объединённом) манифесте Приложения присутствуют разрешения, которые объявляет библиотека планирования задач Android <strong>WorkManager</strong> (WAKE_LOCK, RECEIVE_BOOT_COMPLETED, FOREGROUND_SERVICE) для своих собственных компонентов, а также служебное разрешение уровня подписи, которое создаёт androidx.core. Приложение само их не запрашивает и не использует: они не являются разрешениями времени выполнения, не показывают диалогов и не дают доступа к вашим данным. Они названы здесь потому, что магазин приложений и пользователь видят именно объединённый манифест.</p>
+<p><strong>Чего у Приложения нет:</strong> доступа к интернету, к местоположению, к файлам и хранилищу за пределами своей папки, к контактам, к камере, к журналу звонков и SMS.</p>
+<h2>3. Внешние ссылки</h2>
+<p>В Приложении есть две кнопки, которые могут открыть веб-страницу, и обе нажимаете вы:</p>
+<ul><li><strong>«Открыть на сайте»</strong> на экране политики конфиденциальности — открывает опубликованную Политику.</li><li><strong>«Поддержать разработчика»</strong> — открывает страницу оплаты YooMoney.</li></ul>
+<p>В обоих случаях Приложение передаёт системному браузеру фиксированный адрес и на этом заканчивает участие: страницу показывает браузер, у которого свой доступ к сети и свои правила. Приложение ничего не отправляет, ничего не узнаёт и ничего не получает в ответ. Внутри Приложения нет WebView.</p>
+<h2>4. Голосовой ввод</h2>
+<p>Диктовка использует голосовую службу распознавания самого устройства, запускается кнопкой на экране записи и возвращает текст. <strong>Аудиозаписи не сохраняются</strong>: Приложение получает строку текста, а не запись, и не создаёт аудиофайлов. Работает ли голосовая служба офлайн и куда она передаёт звук, решает эта служба (обычно Google или производитель устройства), а не Приложение — это можно проверить в настройках телефона.</p>
+<h2>5. Напоминания и уведомления</h2>
+<p>Напоминания — единственные уведомления, которые умеет показывать Приложение, и каждое вы создаёте сами. Они планируются и показываются на телефоне: сервера нет, push-сервиса нет.</p>
+<p>В уведомлении есть только заголовок, который вы ввели в форме напоминания, и одна фиксированная нейтральная строка. <strong>Текста записи в нём нет никогда.</strong> Уведомление помечено как приватное (VISIBILITY_PRIVATE), поэтому Android скрывает его содержимое на экране блокировки. Напоминания показываются только с 09:00 до 21:00 по местному времени, и Приложение хранит не больше двадцати.</p>
+<h2>6. Ваши права и контроль</h2>
+<ul><li><strong>«Удалить все данные»</strong> в настройках безвозвратно удаляет зашифрованную базу, ключ, настройки и файлы Приложения — с подтверждением PIN-кодом. Отмены нет и копии на сервере нет, потому что сервера нет.</li><li>Удаление Приложения уничтожает всё, что оно сохранило на устройстве.</li><li>Файлы экспорта остаются там, куда вы их положили, пока вы их не удалите.</li><li>Отозвать любое разрешение можно в настройках Android в любой момент; Приложение продолжит работать без соответствующей функции и скажет, чего лишилось.</li></ul>
+<h2>7. Дети</h2>
+<p>Приложение предназначено для взрослых (18+) и не адресовано детям. В нём нет рекламы и нет контента для взрослых.</p>
+<h2>8. Чем Приложение не является</h2>
+<p>«SaidCapsule» — не терапия, не медицинский и не диагностический инструмент, и он не обещает улучшить или оценить ваши отношения. Он считает то, что вы записали, и показывает подсчёты обратно. Он не решает, кто прав.</p>
+<p>Приложение <strong>не является службой экстренной помощи и не приводит номеров экстренных служб</strong>: оно используется в разных странах, проверить хоть один номер не может, а неверный номер в критический момент хуже, чем никакого. Если нужна помощь, звоните по номеру экстренной службы той страны, где вы находитесь.</p>
+<h2>9. Изменения Политики</h2>
+<p>Если поведение Приложения изменится, этот документ изменится первым: одновременно на этой странице и в самом Приложении. Дата вступления в силу в начале документа — дата действующей редакции. Существенные изменения не вступают в силу задним числом.</p>
+<h2>10. Контакты</h2>
+<p>По любым вопросам, связанным с этой Политикой и обработкой данных: <strong><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="ddb9a4aeb5b8b6b2abb9bcabb4b99da4bcb3b9b8a5f3afa8">[email&#160;protected]</a></strong></p>
+<p>Разработчик: Дышеков Руслан Мухамедович (самозанятый).</p>
+</article>
 
-    <h2>1. Полная автономность и локальное хранение</h2>
-    <p>Приложение работает по принципу <strong>local-first</strong> (исключительно на вашем устройстве). В Приложении <strong>отсутствуют реклама, аналитические трекеры, учётные записи, облачная синхронизация и разрешение на доступ в Интернет</strong>.</p>
-    <ul>
-        <li><strong>Записи дневника и настройки:</strong> все ваши записи, темы, статистика, PIN-код и настройки хранятся только в памяти вашего смартфона в зашифрованной базе данных (SQLCipher с ключом в Android Keystore). Разработчик не имеет доступа к этим данным.</li>
-        <li><strong>Голосовой ввод:</strong> функция диктовки преобразует речь в текст средствами распознавания вашего устройства. Аудиозаписи голоса никогда не сохраняются.</li>
-        <li><strong>Экспорт и резервные копии:</strong> при создании отчётов (JSON, CSV, PDF или зашифрованный бэкап) файлы формируются локально и передаются только в выбранные вами приложения.</li>
-    </ul>
+<hr>
 
-    <h2>2. Разрешения приложения и внешние ссылки</h2>
-    <ul>
-        <li><strong>Биометрия (Biometric):</strong> исключительно для разблокировки дневника по отпечатку пальца по вашему желанию.</li>
-        <li><strong>Микрофон (Record Audio):</strong> исключительно для голосовой диктовки текста записи.</li>
-        <li><strong>Уведомления (Post Notifications):</strong> для отправки локальных напоминаний (содержат только заданный вами заголовок без текста записей).</li>
-        <li><strong>Внешние ссылки:</strong> при нажатии кнопок «Открыть на сайте» или «Поддержать разработчика» Приложение передаёт фиксированный адрес в системный браузер вашего телефона.</li>
-    </ul>
+<article id="en" lang="en">
+<h1>SaidCapsule — Privacy Policy</h1>
+<p>Effective date: 20 December 2026</p>
+<p>This Policy explains how information is handled in the <strong>«SaidCapsule»</strong> mobile application (the "App"), provided by independent developer <strong>Ruslan Dyshekov</strong> (the "Developer").</p>
+<p>The Policy is published at <a href="https://rdyshekov86-hue.github.io/SaidCapsule/">https://rdyshekov86-hue.github.io/SaidCapsule/</a> together with the Russian version. The same text is built into the App and reads without a network connection.</p>
+<h2>1. Offline-first: everything stays on your device</h2>
+<p>The App is strictly <strong>local-first</strong>. What you do in it does not leave your phone.</p>
+<ul><li><strong>No advertising, no analytics, no trackers, no accounts, no cloud sync — and no server.</strong> The App does not even hold android.permission.INTERNET, so it cannot open a network connection at all. There is no server to send anything to, and the Developer keeps no copy of your entries.</li><li><strong>Diary entries and settings</strong> (text, optional summary, mood and intensity, categories and topics, an optional due date, a private flag, your partner's name, your topics, language, theme and security switches) are stored only on the device, in a <strong>SQLCipher (AES-256)</strong> database whose key is generated on the device and wrapped by the <strong>Android Keystore</strong>.</li><li><strong>Your PIN</strong> is stored only as a slow salted hash (<strong>PBKDF2</strong>), never as digits.</li><li><strong>Reports and backups</strong> (JSON, CSV, PDF, encrypted backup) are generated locally and written to the App's own folder, Android/data/app.saidcapsule/files/Documents/SaidCapsule/; they are shared only with the apps you pick. They are ordinary files: once you export, they are your responsibility, and an encrypted export is only as safe as its password.</li><li>Android's own backup is disabled for this App (android:allowBackup="false").</li></ul>
+<h2>2. Permissions, and what the manifest actually contains</h2>
+<p>The App asks you for three permissions, each at the moment you first use the feature, never on start:</p>
+<ul><li><strong>Biometrics</strong> (USE_BIOMETRIC, plus the legacy USE_FINGERPRINT for older Android versions) — solely for optional fingerprint or face unlock of the diary. If you decline, the PIN remains.</li><li><strong>Microphone</strong> (RECORD_AUDIO) — solely for voice dictation into the entry text. If you decline, the dictation button disappears and says why.</li><li><strong>Notifications</strong> (POST_NOTIFICATIONS, Android 13 and newer) — solely for reminders you create yourself. If you decline, the reminder is still saved, the phone will not show it, and the App says so plainly.</li></ul>
+<p>The App's <strong>merged manifest</strong> additionally carries permissions declared by Android's <strong>WorkManager</strong> scheduling library for its own components (WAKE_LOCK, RECEIVE_BOOT_COMPLETED, FOREGROUND_SERVICE), and one signature-level permission generated by androidx.core. The App itself neither asks for nor uses them: none is a runtime permission, none shows a dialog, and none gives access to your data. They are named here because the store and the user see the merged manifest, not the App's own.</p>
+<p><strong>What the App does not have:</strong> internet access, location, access to files or storage outside its own folder, contacts, camera, call logs or SMS.</p>
+<h2>3. External links</h2>
+<p>Two buttons in the App can open a web page, and you press both of them yourself:</p>
+<ul><li><strong>"Open on the website"</strong> on the privacy-policy screen — opens the published Policy.</li><li><strong>"Support the developer"</strong> — opens a YooMoney payment page.</li></ul>
+<p>In both cases the App hands a fixed address to your phone's browser and stops there: the page is shown by the browser, which has its own network access and its own terms. The App sends nothing, learns nothing and receives nothing back. There is no WebView inside the App.</p>
+<h2>4. Voice input</h2>
+<p>Dictation uses your device's own speech recognition service, started by a button in the entry screen, and returns text. <strong>No audio is stored</strong>: the App receives a string, never a recording, and creates no audio files. Whether that speech service works offline and where it sends audio is decided by the service (usually Google's or the device maker's), not by this App — you can check it in your phone's settings.</p>
+<h2>5. Reminders and notifications</h2>
+<p>Reminders are the only notifications this App can show, and you create each one yourself. They are scheduled and drawn on the phone: there is no server and no push service.</p>
+<p>A reminder notification contains the title you typed into the reminder form and one fixed neutral sentence. <strong>It never contains the text of an entry.</strong> It is marked private (VISIBILITY_PRIVATE), so Android also blanks it on the lock screen. Reminders appear only between 09:00 and 21:00 local time, and the App keeps at most twenty of them.</p>
+<h2>6. Your rights and your control</h2>
+<ul><li><strong>"Erase all data"</strong> in Settings permanently deletes the encrypted database, the key, the settings and the App's own files, confirmed with your PIN. There is no undo and no copy on any server, because there is no server.</li><li>Uninstalling the App deletes everything it stored on the device.</li><li>Exported files stay where you put them until you delete them.</li><li>Any permission can be revoked in Android's settings at any time; the App keeps working without the matching feature and says what it lost.</li></ul>
+<h2>7. Children</h2>
+<p>The App is intended for adults (18+) and is not directed at children. It contains no advertising and no age-restricted content.</p>
+<h2>8. What this App is not</h2>
+<p>SaidCapsule is not a therapy, medical or diagnostic tool, and it makes no claim to improve or assess your relationship. It counts what you wrote and shows the counts back to you. It does not tell you who is right.</p>
+<p>The App <strong>is not an emergency service and lists no emergency numbers</strong>: it is used in many countries, it cannot verify a single number, and a wrong number in a crisis is worse than none. If you need help, call the emergency number of the country you are in.</p>
+<h2>9. Changes to this Policy</h2>
+<p>If the App's behaviour changes, this document changes first — on this page and inside the App at the same time. The effective date at the top is the date of the current edition. Substantive changes do not apply retroactively.</p>
+<h2>10. Contact</h2>
+<p>Questions about this Policy or about how data is handled: <strong><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="d0b4a9a3b8b5bbbfa6b4b1a6b9b490a9b1beb4b5a8fea2a5">[email&#160;protected]</a></strong></p>
+<p>Developer: Ruslan Dyshekov (independent).</p>
+</article>
 
-    <h2>3. Ваши права и контакты</h2>
-    <p>Вы можете в любой момент безвозвратно удалить все данные дневника через меню «Настройки → Удалить все данные» (с подтверждением PIN-кодом) или удалив Приложение. По всем вопросам пишите Разработчику: <strong>dyshekovdavid@yandex.ru</strong></p>
-</div>
-
-<div class="card" lang="en">
-    <h1>Privacy Policy for «SaidCapsule»</h1>
-    <div class="date">Effective Date: December 20, 2026</div>
-    <p>This Privacy Policy explains how information is handled in the <strong>«SaidCapsule»</strong> mobile application (the «App»), provided by independent developer <strong>Ruslan Dyshekov</strong>.</p>
-
-    <h2>1. Offline-First & Local Storage</h2>
-    <p>The App is strictly <strong>local-first</strong>. It contains <strong>no advertising, no analytics SDKs, no user accounts, no cloud sync, and no Internet permission</strong>.</p>
-    <ul>
-        <li><strong>Diary Entries & Settings:</strong> All entries, topics, statistics, PIN hashes, and preferences stay solely on your device inside an encrypted database (SQLCipher with keys protected by Android Keystore). The Developer has no access to your data.</li>
-        <li><strong>Voice Dictation:</strong> Speech-to-text runs via your device's speech recognizer. No audio recordings are ever stored.</li>
-        <li><strong>Reports & Backups:</strong> Exported files (JSON, CSV, PDF, or encrypted backups) are generated locally and shared only when initiated by you.</li>
-    </ul>
-
-    <h2>2. App Permissions & External Links</h2>
-    <ul>
-        <li><strong>Biometrics:</strong> solely for optional fingerprint unlock.</li>
-        <li><strong>Microphone:</strong> solely for voice-to-text dictation into the capture field.</li>
-        <li><strong>Notifications:</strong> solely for local reminders (showing only your title, never diary text).</li>
-        <li><strong>External Links:</strong> tapping «Open on the website» or «Support the developer» hands a fixed URL to your phone's external browser.</li>
-    </ul>
-
-    <h2>3. Your Rights & Contact</h2>
-    <p>You can permanently wipe all diary data anytime via «Settings → Erase all data» (PIN-protected) or by uninstalling the App. Developer contact email: <strong>dyshekovdavid@yandex.ru</strong></p>
-</div>
-
-</body>
+<footer>
+  SaidCapsule · app.saidcapsule · <a href="/cdn-cgi/l/email-protection#4d29343e252826223b292c3b24290d342c23292835633f38"><span class="__cf_email__" data-cfemail="593d202a313c32362f3d382f303d192038373d3c21772b2c">[email&#160;protected]</span></a>
+</footer>
+</main>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6cb130dbd77a01e',t:'MTc5NzczMjI0Ng=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6cb130dbd77a01e',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
-
